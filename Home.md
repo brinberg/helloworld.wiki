@@ -1,3 +1,3 @@
 Welcome to the hello world wiki!
 
-todo: update the project name
+to do: update the project name
